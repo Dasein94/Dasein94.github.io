@@ -58,11 +58,11 @@ The effort put into the answer was measured in an exploratory way with response 
 
 -	It is surprising how participants think AI puts effort when responding. This could be explained due to the tendency of anthropomorphise AI. 
 
--	Although the more effort put into the answer predicts empathy and feeling heard for both humans and AI, participants generally rate AI as putting more effort than humans. Effort in human answers have more variability, but can outperform AI (interaction effect).
+-	Although the more effort put into the answer predicts empathy and feeling heard for both humans and AI, participants generally rate AI as putting more effort than humans. Effort in human answers has more variability, but can outperform AI (interaction effect).
 
--	The authors consider to leave out connectedness to the responder as a measure of empathy since the participants actively choose whether a human or an AI will answer. They consider this to be unequal for AI due to the label. However, I think empathy can build into connectedness regardless of the source, and connection can fuel empathy. If we accept AI can have some dimensions of empathy, it is possible that through these dimensions people can feel connected to AI. It would be interesting to check the ratings once the participants had used AI for a while, and met up with a (human) stranger a few times. 
+-	The authors considered leaving out connectedness to the responder as a measure of empathy since the participants actively choose whether a human or an AI will answer. They consider this to be unequal for AI due to the label. However, I think empathy can build into connectedness regardless of the source, and connection can fuel empathy. If we accept AI can have some dimensions of empathy, it is possible that through these dimensions people can feel connected to AI. It would be interesting to check the ratings once the participants had used AI for a while, and met up with a (human) stranger a few times. 
 
--	Humans outperformed in connectedness and authenticity. Although the label effect can be a factor, I think the variability in the human response is also worth exploring. AI gives reliable answers, but if the answer does not work supporting the individual, AI is less flexible than humans. 
+-	Humans outperformed in connectedness and authenticity. Although the label effect can be a factor influencing this item score, I think the variability in the human response is also worth exploring. AI gives reliable answers, but if the answer does not work supporting the individual, AI is less flexible than humans. 
 
 -	The supportive AI empathy dimensions may not be the only ones needed to support a person (let alone doing this in a professional way).
 
