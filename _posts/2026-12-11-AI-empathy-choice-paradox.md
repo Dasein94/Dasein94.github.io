@@ -35,6 +35,9 @@ The effort put into the answer was measured in an exploratory way with response 
  Here authors used real-life scenarios to increase ecological validity. There were 2 parts. Part 1: n=148 from Prolific*. Participants were told to describe 6 situations of their life (relationships, work, or personal goals), both positive and negative, that they would appreciate an empathetic response. Then they had to decide whether they preferred AI or human generated response. They would receive up to 2 answers, one from a human, and the other from AI. Part 2: (n=140 re-recruited from part 1). After reading their situations and responses, participants had to do the ratings. **Results** - Preference for human responders, selecting them an average of 58.4% of the time, 47.97% of participants chose human in the majority of trials. AI responses were perceived more empathetic, made participants feel more heard than human answers. Also, AI answers were perceived more effortful, and capable of predicting both human and AI answers. 
 
 
+ *Prolific: Online platform that allows researchers to recruit participants filtered by demographic characteristics or representative samples for studies. This is also useful for fine-tuning AI models.
+
+
 ## Discussion 
 
 -	The paradox is supported by the 4 studies.
