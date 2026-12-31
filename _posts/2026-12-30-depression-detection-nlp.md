@@ -69,7 +69,9 @@ Finally, the predictive performance of the trained models is evaluated using val
 -	_F1 score_: Harmonic mean of precision and recall
 -	_AUC_: Ability to distinguish between positive and negative cases across different classification thresholds.
 
-![Summary](..//assets/images/nlp_workflow.png)
+
+![Clinical NLP workflow](/assets/images/nlp_workflow.png)
+
 
 ### Fisher et al. (2026) results
 
