@@ -69,7 +69,7 @@ Finally, the predictive performance of the trained models is evaluated using val
 -	_F1 score_: Harmonic mean of precision and recall
 -	_AUC_: Ability to distinguish between positive and negative cases across different classification thresholds.
 
-![NLP workflow]({{ '/assets/images/nlp-workflow.png' | relative_url }})
+![NLP workflow](//assets//images//nlp_workflow.png)
 
 ### Fisher et al. (2026) results
 
@@ -113,6 +113,6 @@ NLP and ML show promising potential for automated depression detection, achievin
 
 
 
-**_* DAIC (Distress Analysis Interview Corpus)**. It uses a virtual interviewer (the “wizard-of-Oz”) operated by a human to elicit responses from the participants. This meta-analysis also includes studies from an extended version where an autonomous AI agent also conducted the interviews. Interestingly, DAIC dataset became a benchmark against which research teams compare their distress detection (e.g., AVEC – Audio/Visual Emotion Challenge)._ 
+_**DAIC (Distress Analysis Interview Corpus)**. It uses a virtual interviewer (the “wizard-of-Oz”) operated by a human to elicit responses from the participants. This meta-analysis also includes studies from an extended version where an autonomous AI agent also conducted the interviews. Interestingly, DAIC dataset became a benchmark against which research teams compare their distress detection (e.g., AVEC – Audio/Visual Emotion Challenge)._ 
 
 
