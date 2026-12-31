@@ -48,8 +48,8 @@ Once the text is pre-processed, it has to be transformed into a numerical repres
 
 -	**Word2Vec** (e.g., what words are likely to appear around depression?). A predictive model that learns word representations by exploiting local context (nearby words). It uses two architectures: 
 
-- ***CBOW (Continuous Bag of Words)***. Predicts a target word using its surrounding context.
-- ***Skip-gram***. Predicts surrounding words using a target word.
+    - ***CBOW (Continuous Bag of Words)***. Predicts a target word using its surrounding context.
+    - ***Skip-gram***. Predicts surrounding words using a target word.
 
 -	**GloVe** (e.g., how frequently do depression, anxiety and sleep co-occur throughout the corpus?). A count-based model that learns word representations by analysing global word co-occurrence statistics across the entire corpus. It used a word-word co-occurrence matrix to identify how frequently words appear together and incorporates this information into their vector representations.
 
@@ -69,7 +69,7 @@ Finally, the predictive performance of the trained models is evaluated using val
 -	_F1 score_: Harmonic mean of precision and recall
 -	_AUC_: Ability to distinguish between positive and negative cases across different classification thresholds.
 
-![NLP workflow](assets/images/nlp-workflow.png)
+![NLP workflow]({{ '/assets/images/nlp-workflow.png' | relative_url }})
 
 ### Fisher et al. (2026) results
 
@@ -87,7 +87,15 @@ The pooled results were:
 
 From subgroup analyses and a meta-regression, text source is important and the only variable that explained variability in the meta-regression. Structural clinical interviews achieved higher pooled accuracy (84%).
 
-I find interesting the result authors obtained comparing feature-extraction techniques: linguistic/lexicon-based features – 86%; word embeddings – 84%; transformer-based features – 81%; simple textual features – 75%; hybrid features – 74%. This means that the more sophisticated models did not necessarily outperform simpler approaches. Although the number of datasets by technique differ (less power), the authors discussed that depression may be associated with relatively identifiable linguistic patterns, such as emotional vocabulary, first-person pronouns and expressions of negative affect. Consequently, carefully selected linguistic features may sometimes be sufficient for prediction without requiring computationally expensive transformer architectures.
+I find interesting the result authors obtained comparing feature-extraction techniques:
+
+    Linguistic/lexicon-based features – 86%
+    Word embeddings – 84%
+    Transformer-based features – 81%
+    Simple textual features – 75%
+    Hybrid features – 74%.
+
+This means that the more sophisticated models did not necessarily outperform simpler approaches. Although the number of datasets by technique differ (less power), the authors discussed that depression may be associated with relatively identifiable linguistic patterns, such as emotional vocabulary, first-person pronouns and expressions of negative affect. Consequently, carefully selected linguistic features may sometimes be sufficient for prediction without requiring computationally expensive transformer architectures.
 
 ### Limitations
 
@@ -105,6 +113,6 @@ NLP and ML show promising potential for automated depression detection, achievin
 
 
 
-_*It uses a virtual interviewer (the “wizard-of-Oz”) operated by a human to elicit responses from the participants. This meta-analysis also includes studies from an extended version where an autonomous AI agent also conducted the interviews. Interestingly, DAIC dataset became a benchmark against which research teams compare their distress detection (e.g., AVEC – Audio/Visual Emotion Challenge)._ 
+**_* DAIC (Distress Analysis Interview Corpus)**. It uses a virtual interviewer (the “wizard-of-Oz”) operated by a human to elicit responses from the participants. This meta-analysis also includes studies from an extended version where an autonomous AI agent also conducted the interviews. Interestingly, DAIC dataset became a benchmark against which research teams compare their distress detection (e.g., AVEC – Audio/Visual Emotion Challenge)._ 
 
 
