@@ -38,7 +38,7 @@ The raw text is cleaned and standardised with operations such as:
 
 -	Handling punctuation, special characters, irrelevant words…
 
-Once the text is pre-processed, it has to be transformed into a numerical representation that machine learning algorithms can interpret (process is known as **feature extraction** or text representation). NLP has different techniques:
+Once the text is pre-processed, it has to be transformed into a numerical representation that machine learning algorithms can interpret (this process is known as **feature extraction** or text representation). NLP has different techniques:
 
 -	**Clinical Named Entity Recognition (NER)**. This is not used in this study, but what it does is to identify and extract text spans belonging to pre-defined entity types such as medications, or diagnoses. 
 
@@ -75,7 +75,7 @@ Finally, the predictive performance of the trained models is evaluated using val
 ![Clinical NLP workflow](/assets/images/nlp_workflow.png)
 
 
-### Fisher et al. (2026) results
+### Fisher et al. (2026)'s results
 
 Model performance metrics included 43 independent datasets, comprising 40983 text samples. One “representative” model performance estimate was selected per dataset (the best-performance model) to avoid statistical dependence between multiple estimates derived from the same dataset.
 
@@ -99,7 +99,7 @@ I find interesting the result authors obtained comparing feature-extraction tech
     Simple textual features – 75%
     Hybrid features – 74%.
 
-This means that the more sophisticated models did not necessarily outperform simpler approaches. Although the number of datasets by technique differ (less power), the authors discussed that depression may be associated with relatively identifiable linguistic patterns, such as emotional vocabulary, first-person pronouns and expressions of negative affect. Consequently, carefully selected linguistic features may sometimes be sufficient for prediction without requiring computationally expensive transformer architectures.
+This means that the more sophisticated models did not necessarily outperform simpler approaches. Although the number of datasets by technique differ (less power), the authors discussed that depression may be associated with relatively identifiable linguistic patterns, such as emotional vocabulary, first-person pronouns and expressions of negative affect. Consequently, carefully selected linguistic features may sometimes be sufficient for prediction without requiring computationally expensive transformer architectures. However, a head-to-head comparison needs to be tested to firmly draw superiority of model a against model b.
 
 ### Limitations
 
