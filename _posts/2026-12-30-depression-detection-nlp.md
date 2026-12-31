@@ -1,12 +1,12 @@
 ---
 title: "Language-based detection of depression with machine learning: systematic review and meta-analysis"
 categories: [research]
-tags: [Depression, machine learning, NLP]
+tags: [Depression, Machine Learning, NLP]
 ---
 
 ## Fisher, Jaffe, Pidvirny, Tierney, Vaidean, Dongre, & Webb (2026)
 
-This paper evaluates the performance of natural language processing (NLP) and machine learning models in detecting depression through a meta-analysis (k=123 studies from 2013 to 2025, with 35171 participants and 59675 text samples). 
+This note reviews a 2026 systematic review and meta-analysis of NLP-based depression detection, focusing on how clinical text is transformed into machine-readable features, how predictive models are evaluated, and what the findings mean for healthcare analytics. 
 
 The inclusion criteria of the studies analysed were:
 
@@ -18,15 +18,17 @@ The inclusion criteria of the studies analysed were:
 
 -	 Studies were peer-reviewed.  
 
-**Accuracy** was used as the **main performance metric** due to consistency when pooling measures across different studies. Other metrics were also reported.
+Although 123 studies from 2013 to 2025 met the systematic review's inclusion criteria, the quantitative synthesis included 43 studies and 40983 text samples. The remaining studies contributed to the broader descriptive review but were not included in the pooled estimates.
+
+**Accuracy** was used as the **main performance metric** due to consistency when pooling measures across different studies. Other metrics were also reported since relying only in accuracy when estimating a model is not convenient when the sample is not balanced (people with and without depression).
 
 The authors reported variability between studies: 55.7% of the studies used the _Distress Analysis Interview Corpus (DAIC)*_. DAIC is a multimodal dataset of semi-clinical interviews assessing depression, anxiety, or post-traumatic stress disorder (in North America). Other sources of heterogeneity came from language, gender, text source (structured clinical interview, text messaging…), as well as how the model framed the classification task: is depression a binary outcome? Multi-class? Or continuous score?
 
 ### **About NLP feature extraction and classification methods** _(connection with prior literature)_:
 
-Before summarising this section, I explain some concepts on NLP workflow below.
+Before summarising this section, I explain some concepts on NLP workflow.
 
-The process starts with unstructured textual information obtained from different sources, e.g., electronic health records. Machine learning cannot interpret text, and it is needed to process it to a numerical structure. 
+The process starts with unstructured textual information obtained from different sources, e.g., electronic health records. Machine learning algorithms require text to be transformed into numerical representations before modelling. 
 
 The raw text is cleaned and standardised with operations such as:
 
@@ -38,7 +40,7 @@ The raw text is cleaned and standardised with operations such as:
 
 Once the text is pre-processed, it has to be transformed into a numerical representation that machine learning algorithms can interpret (process is known as **feature extraction** or text representation). NLP has different techniques:
 
--	**Clinical Named Entity Recognition (NER)**. This is not used in this study, but what it does is to identify and extract specific entities (medications, diagnoses…) that were pre-defined from raw data.
+-	**Clinical Named Entity Recognition (NER)**. This is not used in this study, but what it does is to identify and extract text spans belonging to pre-defined entity types such as medications, or diagnoses. 
 
 -	**Bag of Words (BoW)**. Represents text through the frequency of individual words, disregarding most grammatical structure and word order.
 
@@ -51,9 +53,9 @@ Once the text is pre-processed, it has to be transformed into a numerical repres
     - ***CBOW (Continuous Bag of Words)***. Predicts a target word using its surrounding context.
     - ***Skip-gram***. Predicts surrounding words using a target word.
 
--	**GloVe** (e.g., how frequently do depression, anxiety and sleep co-occur throughout the corpus?). A count-based model that learns word representations by analysing global word co-occurrence statistics across the entire corpus. It used a word-word co-occurrence matrix to identify how frequently words appear together and incorporates this information into their vector representations.
+-	**GloVe** (e.g., how frequently do depression, anxiety and sleep co-occur throughout the corpus?). A count-based model that learns word representations by analysing global word co-occurrence statistics across the entire corpus. It uses a word-word co-occurrence matrix to identify how frequently words appear together and incorporates this information into their vector representations.
 
--	**FastText**. An extension of Word2Vec that represents words using character-level n-grams (sub-word units). This allows it to capture morphological information and generate representations for words that were not encountered during training.
+-	**FastText**. An extension of Word2Vec that represents words using character-level n-grams (sub-word units). It can construct representations for out-of-vocabulary words from their character n-grams, provided those subword units are represented in training.
 
 -	**Transformer-based models**. Use contextual representations and attention mechanisms to capture relationships between words and their surrounding context. E.g., _BERT_ uses bidirectional self-attention to consider the surrounding context when interpreting words (I am feeling down/The temperature is down).
 
@@ -79,13 +81,13 @@ Model performance metrics included 43 independent datasets, comprising 40983 tex
 
 The pooled results were:
 
-| Metric | Pooled estimate | 
-|:---:|:---:|
-| Accuracy | 0,80 | 
-| Prediction | 0,78 | 
-| Recall | 0,76 | 
-| AUC | 0,79 | 
-| Balanced accuracy | 0,71 |
+| Metric | Pooled estimate | 95% CI |  
+|:---:|:---:|:---:|
+| Accuracy | 0,80  (I2 = 98,4%) | 0,76-0,83 | 
+| Precision | 0,78 | 0,72-0,83 |
+| Recall | 0,76 | 0,68-0,83 |
+| AUC | 0,79 | 0,7-0,85 |
+| Balanced accuracy | 0,71 | 0,63-0,78 |
 
 From subgroup analyses and a meta-regression, text source is important and the only variable that explained variability in the meta-regression. Structural clinical interviews achieved higher pooled accuracy (84%).
 
